@@ -10,7 +10,7 @@ Há um carrossel com imagens dos principais portos logo abaixo. Além disso, os 
 ![image](https://github.com/ramoncodeiro/Atividade465Anos/assets/160085973/af87a44f-a32b-4943-9657-361c0af58228)
 
 Scaffold:
-Motivo do Uso: O Scaffold é um widget básico para a estrutura de layout da tela. Ele fornece suporte para a barra de aplicativos, rodapés flutuantes (floating action buttons), e uma área de corpo para o conteúdo principal.
+Motivo do Uso: O Scaffold é um widget básico para a estrutura de layout da tela. Ele fornece suporte para a barra de aplicativos, rodapés flutuantes, e uma área de corpo para o conteúdo principal.
 Funcionalidades: Cria uma estrutura básica para a tela, permitindo a adição de elementos como AppBar e body.
 
 AppBar:
