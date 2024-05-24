@@ -16,7 +16,7 @@ Ao clicar no quarto torna-se possível ver o horário de funcionamento e valores
 
 ![image](https://github.com/ramoncodeiro/Atividade465Anos/assets/160085973/0b9af4b8-6355-484d-ad06-20f88673cc34)
 
-Por fim o quinto abre-se para dar espaço a um formulário de avaliação do porto.
+Por fim o quinto abre-se para dar espaço a um formulário de avaliação do porto. E no canto inferior direito encontra-se um botão que retorna para a página inicial.
 
 Scaffold:
 Motivo do Uso: Estrutura básica da tela.
