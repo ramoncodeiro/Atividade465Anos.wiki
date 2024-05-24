@@ -1,3 +1,5 @@
+
+***
 Proposta da Aplicação:
 A proposta deste aplicativo é oferecer um guia completo das infraestruturas portuárias na região litorânea de São Paulo. Ele visa fornecer informações detalhadas sobre os portos, suas instalações, serviços e possíveis integrações entre eles. Esse aplicativo vai ser útil para diversos públicos, incluindo profissionais da indústria marítima, empresas de logística, autoridades portuárias e interessados em conhecer a importância desses portos para a economia local.
 Pesquisa e Justificativa da Relevância do Tema:
@@ -48,3 +50,5 @@ Diferenças entre a Margem Direita e Margem Esquerda do Porto de Guarujá e Sant
 https://blog.venuscargo.com.br/diferencas-entre-a-margem-direita-e-margem-esquerda-do-porto-de-guaruja-e-santos-entenda/
 Porto de Santos tem recorde semestral de movimentação de cargas – Disponível em:
 https://www.pinho.com.br/post/porto-de-santos-tem-recorde-semestral-de-movimentacao-de-cargas#:~:text=O%20Porto%20de%20Santos%20%C3%A9,maior%20porto%20da%20Am%C3%A9rica%20Latina.
+
+***
