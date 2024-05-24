@@ -4,7 +4,7 @@
 A primeira, abre uma tela com três dos principais portos da região litorânea de São Paulo, onde cada imagem é um botão que leva a uma descrição detalhada de cada porto. Existe também um botão na parte inferior da tela que aponta para a página inicial novamente. 
 
 •	Widget: ListView
-•	Implementação: O ListView é um widget utilizado para exibir uma lista de itens roláveis. Ele pode ser configurado para mostrar dados estáticos e permite interações com os itens da lista, como seleção e rolagem.
+•	Motivo do uso: O ListView é um widget utilizado para exibir uma lista de itens roláveis. Funcionalidades: Ele pode ser configurado para mostrar dados estáticos e permite interações com os itens da lista, como seleção e rolagem.
 Tela de Detalhes do Porto:
 •	Widgets: Text, Image, Container
 •	Implementação: Utilizaremos Text para exibir informações descritivas sobre o porto, Image para mostrar fotos das instalações e Container para organizar o layout da tela de detalhes.
