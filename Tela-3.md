@@ -17,3 +17,47 @@ Ao clicar no quarto torna-se possível ver o horário de funcionamento e valores
 ![image](https://github.com/ramoncodeiro/Atividade465Anos/assets/160085973/0b9af4b8-6355-484d-ad06-20f88673cc34)
 
 Por fim o quinto abre-se para dar espaço a um formulário de avaliação do porto.
+
+Scaffold:
+Motivo do Uso: Estrutura básica da tela.
+Funcionalidades: Fornece suporte para a barra de aplicativos, corpo da tela, e outros componentes estruturais.
+
+AppBar:
+Motivo do Uso: Para exibir o título da tela.
+Funcionalidades: Exibe o título da aplicação.
+
+ListView:
+Motivo do Uso: Para exibir uma lista de itens rolável.
+Funcionalidades: Exibe uma lista de itens que podem ser rolados verticalmente.
+
+ListTile:
+Motivo do Uso: Para criar itens de lista interativos.
+Funcionalidades: Exibe um item de lista com título e ícones de expansão.
+
+ExpansionTile:
+Motivo do Uso: Para criar itens de lista que podem ser expandidos para mostrar mais informações.
+Funcionalidades: Exibe um título que pode ser clicado para expandir e mostrar mais conteúdo.
+
+Text:
+Motivo do Uso: Para exibir texto descritivo.
+Funcionalidades: Exibe texto simples.
+
+Container:
+Motivo do Uso: Para criar seções estilizadas e organizadas.
+Funcionalidades: Define o layout e estilo dos widgets filhos.
+
+GoogleMap (de um pacote externo como google_maps_flutter):
+Motivo do Uso: Para exibir um mapa interativo.
+Funcionalidades: Exibe um mapa com a localização do porto.
+
+Form:
+Motivo do Uso: Para criar um formulário de avaliação.
+Funcionalidades: Agrupa e gerencia campos de entrada de formulário.
+
+TextFormField:
+Motivo do Uso: Para campos de entrada de texto no formulário.
+Funcionalidades: Permite a entrada de texto pelo usuário.
+
+ElevatedButton:
+Motivo do Uso: Para enviar o formulário.
+Funcionalidades: Cria um botão elevado com ação.
