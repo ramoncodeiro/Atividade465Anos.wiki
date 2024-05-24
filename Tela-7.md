@@ -1,0 +1,2 @@
+![image](https://github.com/ramoncodeiro/Atividade465Anos/assets/160085973/c42bfab0-87c5-4c35-b890-ae91b5371077)
+Por último, ao clicar no último objeto da tela inicial, abre-se um container com uma text que possui uma explicação sobre a aplicação
